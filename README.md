@@ -46,10 +46,9 @@
 
 1. Open your **n8n Editor UI**  
 2. Click **Import → From File**
-3. Select the file: `Catatan Keuangan.json`
+3. Select the file: `financial-records.json`
 4. Configure and connect credentials:
    - **Telegram Bot API**
    - **Google Sheets OAuth2**
    - **Google Gemini (PaLM)**
-5. Activate the workflow  
-6. Send a Telegram message such as:
+5. Activate the workflow
